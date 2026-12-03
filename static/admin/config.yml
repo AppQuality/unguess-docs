@@ -77,6 +77,9 @@ collections:
         label: Body
         widget: markdown
         modes: [rich_text, raw]
+        # Listing components replaces Sveltia's default (image, code-block, custom ones):
+        # `table` enables tables in the editor, also when pasting from Google Docs.
+        editor_components: [image, code-block, table, admonition]
 
   - name: docs_it
     label: Docs (Italiano)
