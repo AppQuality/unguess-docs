@@ -1,6 +1,7 @@
 ---
-sidebar_position: 1
 title: Regole di compilazione dei bug
+sidebar_position: 1
+unlisted: true
 ---
 
 # Regole di compilazione dei bug
