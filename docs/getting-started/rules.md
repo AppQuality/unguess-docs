@@ -1,9 +1,5 @@
 ---
-title: ''
-sidebar_label: ''
 sidebar_position: 1
-description: ''
-slug: ''
 ---
 
 # Bug reporting rules

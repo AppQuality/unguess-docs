@@ -21,6 +21,10 @@ logo:
   src: /img/favicon.ico
 # site_url / display_url are set at runtime in index.html (current origin).
 
+# Docusaurus rejects empty `slug` / `sidebar_label`: leave unset optional fields out.
+output:
+  omit_empty_optional_fields: true
+
 media_folder: static/img/uploads
 public_folder: /img/uploads
 
