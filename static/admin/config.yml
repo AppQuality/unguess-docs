@@ -73,6 +73,11 @@ collections:
         widget: string
         required: false
         hint: Optional custom URL, e.g. "/" for the home page. Leave empty to use the file path.
+      - name: unlisted
+        label: Hidden from sidebar
+        widget: boolean
+        required: false
+        hint: Hides the page from sidebar, search and sitemap (production only). The URL keeps working.
       - name: body
         label: Body
         widget: markdown
