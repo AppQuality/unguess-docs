@@ -31,6 +31,10 @@ const config: Config = {
     // .md files are parsed as CommonMark, .mdx as MDX: content written in the
     // CMS editor won't break the build because of a stray `{` or `<`.
     format: 'detect',
+    // Keep the `:::tip Title` admonition syntax (written by the CMS component in
+    // static/admin/index.html): `future.v4` turns this compat off by default.
+    // shortcut: compat goes away in Docusaurus v4, then switch content + CMS to `:::tip[Title]`.
+    mdx1Compat: {admonitions: true},
     hooks: {
       onBrokenMarkdownLinks: 'warn',
     },
