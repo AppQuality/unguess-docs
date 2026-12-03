@@ -55,6 +55,22 @@ const config: Config = {
       {
         docs: {
           sidebarPath: './sidebars.ts',
+          // A folder whose _category_.json has "customProps": {"hidden": true} is left out of
+          // the sidebar; its articles stay reachable by URL and links.
+          sidebarItemsGenerator: ({defaultSidebarItemsGenerator, ...args}) => {
+            const hiddenDirs = Object.entries(args.categoriesMetadata)
+              .filter(([, meta]) => meta.customProps?.hidden === true)
+              .map(([dir]) => dir);
+            return defaultSidebarItemsGenerator({
+              ...args,
+              docs: args.docs.filter(
+                (doc) =>
+                  !hiddenDirs.some(
+                    (dir) => doc.sourceDirName === dir || doc.sourceDirName.startsWith(`${dir}/`),
+                  ),
+              ),
+            });
+          },
           routeBasePath: '/',
           editUrl: ({locale, docPath}) =>
             locale === 'en'
