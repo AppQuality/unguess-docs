@@ -1,7 +1,9 @@
 ---
-sidebar_position: 2
 title: Bug types
+sidebar_position: 2
+unlisted: true
 ---
+
 ## Recognize types, their severity, and replicability
 
 :::info
