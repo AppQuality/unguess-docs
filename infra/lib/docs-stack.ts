@@ -88,7 +88,7 @@ export class DocsStack extends cdk.Stack {
       cpu: props.cpu ?? 256,
       memoryLimitMiB: props.memoryMiB ?? 512,
       runtimePlatform: {
-        cpuArchitecture: ecs.CpuArchitecture.ARM64, // Graviton: ~20% cheaper
+        cpuArchitecture: ecs.CpuArchitecture.X86_64, // x86: image builds natively on dev machines and CI
         operatingSystemFamily: ecs.OperatingSystemFamily.LINUX,
       },
     });
@@ -105,7 +105,7 @@ export class DocsStack extends cdk.Stack {
     });
 
     const image = ecs.ContainerImage.fromAsset(path.join(__dirname, '..', '..'), {
-      platform: ecrAssets.Platform.LINUX_ARM64,
+      platform: ecrAssets.Platform.LINUX_AMD64,
       exclude: ['infra', 'node_modules', 'build', '.docusaurus', '.git'],
       buildArgs: {
         SITE_URL: publicUrl ?? 'http://localhost',
@@ -200,7 +200,7 @@ export class DocsStack extends cdk.Stack {
       const alb = new elbv2.ApplicationLoadBalancer(this, 'Alb', {
         vpc,
         internetFacing: true,
-        vpcSubnets: {subnetType: ec2.SubnetType.PUBLIC},
+        vpcSubnets: {subnetType: ec2.SubnetType.PUBLIC, onePerAz: true}, // an ALB takes at most one subnet per AZ
       });
       serviceSg.addIngressRule(alb.connections.securityGroups[0], ec2.Port.tcp(8080), 'From ALB');
 

@@ -9,7 +9,7 @@ RUN npm ci --no-audit --no-fund
 COPY . .
 ARG SITE_URL=https://docs.unguess.io
 ARG GITHUB_REPO=AppQuality/unguess-docs
-ARG GITHUB_BRANCH=main
+ARG GITHUB_BRANCH=master
 ENV SITE_URL=$SITE_URL GITHUB_REPO=$GITHUB_REPO GITHUB_BRANCH=$GITHUB_BRANCH
 RUN npm run build && node server/precompress.mjs build
 

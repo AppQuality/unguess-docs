@@ -74,7 +74,7 @@ Tutto in `infra/cdk.json` → `context.docs`:
 | `vpcId` | riusa una VPC esistente (subnet pubbliche). Vuoto = VPC nuova **senza NAT** |
 | `albListenerArn`, `albSecurityGroupId` (+ `albDnsName`, `albCanonicalHostedZoneId` per il DNS) | riusa il listener HTTPS di un ALB esistente con una regola host-header → **~25 $/mese in meno** |
 | `spot` | `true` (default) Fargate Spot; `false` on-demand |
-| `cpu` / `memoryMiB` | default 256 / 512 (ARM64) |
+| `cpu` / `memoryMiB` | default 256 / 512 (x86_64) |
 | `githubRepo`, `githubBranch` | repo usato da CMS, link "Edit this page" e ruolo di deploy |
 | `githubOidcProviderArn` | se l'account ha già il provider OIDC di GitHub (ce n'è uno solo per account) |
 | `oauthAllowedUsers` | opzionale, login GitHub ammessi all'admin (separati da virgola) |
@@ -99,7 +99,7 @@ Nel repo GitHub → Settings → Variables → Actions:
 - `AWS_DEPLOY_ROLE_ARN` = output `GithubDeployRoleArn`
 - `AWS_REGION` = `eu-west-1` (opzionale)
 
-Da qui ogni push su `main` (anche dal CMS) esegue `cdk deploy` su un runner ARM nativo.
+Da qui ogni push su `master` (anche dal CMS) esegue `cdk deploy` su un runner GitHub (`ubuntu-latest`).
 Deploy rolling senza downtime, con rollback automatico se il nuovo task non diventa healthy.
 
 ## Costi (indicativi, eu-west-1, traffico basso)
@@ -108,12 +108,12 @@ Deploy rolling senza downtime, con rollback automatico se il nuovo task non dive
 | --- | --- | --- |
 | Application Load Balancer | ~19 $ | – |
 | IPv4 pubblici (2 ALB + 1 task) | ~11 $ | ~3,7 $ |
-| Fargate Spot ARM 0.25 vCPU / 0.5 GB, 1 task | ~2–3 $ | ~2–3 $ |
+| Fargate Spot x86 0.25 vCPU / 0.5 GB, 1 task | ~2–3 $ | ~2–3 $ |
 | CloudWatch Logs (7 gg), ECR, SSM | < 1 $ | < 1 $ |
 | **Totale** | **~33 $/mese** | **~7 $/mese** |
 
 Scelte fatte per contenere i costi: nessun NAT Gateway (~35 $/mese risparmiati) né VPC
-endpoint, task con IP pubblico ma raggiungibile solo dall'ALB, Graviton + Spot, Container
+endpoint, task con IP pubblico ma raggiungibile solo dall'ALB, Spot, Container
 Insights spento, log a 7 giorni, parametri SSM invece di Secrets Manager, asset
 precompressi (CPU minima). Con un solo task Spot un'interruzione può causare 1–2 minuti di
 indisponibilità: se non è accettabile metti `spot: false` (~+5 $/mese).

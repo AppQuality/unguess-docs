@@ -30,7 +30,7 @@ new DocsStack(app, str('stackName') ?? 'UnguessDocs', {
   cpu: num('cpu'),
   memoryMiB: num('memoryMiB'),
   githubRepo: str('githubRepo') ?? 'AppQuality/unguess-docs',
-  githubBranch: str('githubBranch') ?? 'main',
+  githubBranch: str('githubBranch') ?? 'master',
   createDeployRole: bool('createDeployRole'),
   githubOidcProviderArn: str('githubOidcProviderArn'),
   oauthClientIdParam: str('oauthClientIdParam') ?? '/unguess-docs/github-oauth-client-id',

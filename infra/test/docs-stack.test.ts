@@ -5,12 +5,12 @@ import {DocsStack} from '../lib/docs-stack';
 const base = {
   env: {account: '111111111111', region: 'eu-west-1'},
   githubRepo: 'AppQuality/unguess-docs',
-  githubBranch: 'main',
+  githubBranch: 'master',
   oauthClientIdParam: '/unguess-docs/github-oauth-client-id',
   oauthClientSecretParam: '/unguess-docs/github-oauth-client-secret',
 };
 
-test('cost guards: no NAT, Spot, ARM64, short log retention', () => {
+test('cost guards: no NAT, Spot, small task, short log retention', () => {
   const app = new cdk.App();
   const stack = new DocsStack(app, 'T1', {...base, domainName: 'docs.example.com', certificateArn: 'arn:aws:acm:eu-west-1:111111111111:certificate/x'});
   const t = Template.fromStack(stack);
@@ -23,7 +23,7 @@ test('cost guards: no NAT, Spot, ARM64, short log retention', () => {
   t.hasResourceProperties('AWS::ECS::TaskDefinition', {
     Cpu: '256',
     Memory: '512',
-    RuntimePlatform: {CpuArchitecture: 'ARM64', OperatingSystemFamily: 'LINUX'},
+    RuntimePlatform: {CpuArchitecture: 'X86_64', OperatingSystemFamily: 'LINUX'},
   });
   t.hasResourceProperties('AWS::Logs::LogGroup', {RetentionInDays: 7});
   t.hasResourceProperties('AWS::ElasticLoadBalancingV2::Listener', {Port: 443, Protocol: 'HTTPS'});

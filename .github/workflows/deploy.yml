@@ -1,10 +1,10 @@
 name: Deploy
 
-# Every push to main (including commits made from /admin) rebuilds the image and
+# Every push to master (including commits made from /admin) rebuilds the image and
 # rolls it out on ECS through `cdk deploy`.
 on:
   push:
-    branches: [main]
+    branches: [master]
   workflow_dispatch:
 
 # CMS saves can arrive in bursts: run one deploy at a time and skip stale ones.
@@ -18,8 +18,7 @@ permissions:
 
 jobs:
   deploy:
-    # Native ARM runner: the image targets Fargate Graviton, no QEMU emulation needed.
-    runs-on: ubuntu-24.04-arm
+    runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4

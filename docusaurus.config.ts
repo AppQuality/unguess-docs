@@ -6,7 +6,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 // SITE_URL / GITHUB_REPO / GITHUB_BRANCH can be overridden at build time (Docker build args).
 const siteUrl = process.env.SITE_URL ?? 'https://docs.unguess.io';
 const githubRepo = process.env.GITHUB_REPO ?? 'AppQuality/unguess-docs';
-const githubBranch = process.env.GITHUB_BRANCH ?? 'main';
+const githubBranch = process.env.GITHUB_BRANCH ?? 'master';
 
 const config: Config = {
   title: 'UNGUESS Support',

@@ -19,7 +19,7 @@ container su **ECS Fargate** (AWS CDK). Setup, costi e config CDK sono descritti
 | `server/precompress.mjs` | genera `.br` / `.gz` accanto agli asset di `build/` |
 | `Dockerfile` | build Docusaurus + runtime `node:22-alpine` (solo `build/` e `server.mjs`) |
 | `infra/` | progetto CDK separato (proprio `package.json`). Stack in `infra/lib/docs-stack.ts`, config in `infra/cdk.json` → `context.docs` |
-| `.github/workflows/` | `ci.yml` su PR (typecheck + build, tsc + jest infra); `deploy.yml` su push a `main` → `cdk deploy` |
+| `.github/workflows/` | `ci.yml` su PR (typecheck + build, tsc + jest infra); `deploy.yml` su push a `master` → `cdk deploy` |
 
 ## Comandi
 
@@ -57,8 +57,8 @@ Per `infra/`: `npx tsc && npx jest` dentro `infra/`.
   `server.mjs` (404 localizzate) e aggiungere una collezione in `static/admin/config.yml`.
 - Repo/branch sono ripetuti in più posti: `docusaurus.config.ts`, `Dockerfile`, `infra/cdk.json`,
   `static/admin/config.yml` (`backend.repo`). Cambiarli in tutti.
-- **Ogni push su `main` va in produzione** (anche i salvataggi dal CMS). Lavorare su branch + PR.
-- Infra pensata a basso costo (niente NAT, Spot, ARM64, log 7 gg): i test in
+- **Ogni push su `master` va in produzione** (anche i salvataggi dal CMS). Lavorare su branch + PR.
+- Infra pensata a basso costo (niente NAT, Spot, task piccolo, log 7 gg): i test in
   `infra/test/docs-stack.test.ts` lo verificano. Non introdurre NAT Gateway, Secrets Manager o
   Container Insights senza motivo esplicito.
 - Credenziali OAuth in SSM Parameter Store (`/unguess-docs/github-oauth-client-*`), mai nel repo.

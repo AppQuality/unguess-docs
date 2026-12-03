@@ -7,7 +7,7 @@
 backend:
   name: github
   repo: AppQuality/unguess-docs # <- change to the repo that hosts this project
-  branch: main
+  branch: master
   # Every save is a commit on `branch`; the GitHub Action then redeploys the site.
   commit_messages:
     create: 'docs: create {{collection}} “{{slug}}”'
