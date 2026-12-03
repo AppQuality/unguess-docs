@@ -1,6 +1,7 @@
 ---
-sidebar_position: 3
 title: Realizzare uno screenshot
+sidebar_position: 3
+unlisted: true
 ---
 
 # Produrre uno screenshot da allegare ad un Bug
