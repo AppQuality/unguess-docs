@@ -1,6 +1,7 @@
 ---
-slug: /
 sidebar_position: 1
+slug: /
+unlisted: true
 ---
 
 # Welcome
