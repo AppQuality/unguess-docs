@@ -40,10 +40,44 @@
         }),
         toBlock: ({type = 'info', title = '', content = ''}) =>
           `:::${type}${title ? ` ${title}` : ''}\n\n${content.trim()}\n\n:::`,
+        // Sveltia turns pasted HTML elements with the preview's root tag into this component:
+        // a made-up tag, so a pasted <div> (Google Docs wraps tables in one) stays content.
         toPreview: ({type = 'info', title = '', content = ''}) =>
-          `<div style="border-left:4px solid #2b8473;padding:8px 12px;margin:8px 0;background:#f3f8f7">` +
-          `<strong>${(title || type).toUpperCase()}</strong><div>${content}</div></div>`,
+          `<admonition style="display:block;border-left:4px solid #2b8473;padding:8px 12px;margin:8px 0;background:#f3f8f7">` +
+          `<strong>${(title || type).toUpperCase()}</strong><div>${content}</div></admonition>`,
       });
+
+      // Sveltia saves a line break inside a table cell as a literal "\n" in the Markdown table.
+      // Pasted tables (e.g. Google Docs: a <p> per line) get each cell flattened to one line.
+      let repasting = false;
+      document.addEventListener(
+        'paste',
+        (event) => {
+          const html = event.clipboardData?.getData('text/html') ?? '';
+          if (repasting || !html.includes('<table') || !event.target.closest?.('[data-lexical-editor]')) return;
+          const doc = new DOMParser().parseFromString(html, 'text/html');
+          const cells = doc.querySelectorAll('td, th');
+          cells.forEach((cell) => {
+            cell.querySelectorAll('br').forEach((br) => br.replaceWith(' '));
+            cell.querySelectorAll('p, div').forEach((block, i) => {
+              if (i) block.before(' ');
+              block.replaceWith(...block.childNodes);
+            });
+          });
+          event.preventDefault();
+          event.stopImmediatePropagation();
+          const data = new DataTransfer();
+          data.setData('text/html', doc.body.innerHTML);
+          data.setData('text/plain', event.clipboardData.getData('text/plain'));
+          repasting = true;
+          try {
+            event.target.dispatchEvent(new ClipboardEvent('paste', {clipboardData: data, bubbles: true, cancelable: true}));
+          } finally {
+            repasting = false;
+          }
+        },
+        true,
+      );
 
       // Merged on top of config.yml. On localhost you can also use
       // "Work with Local Repository" (Chromium) without any OAuth.
