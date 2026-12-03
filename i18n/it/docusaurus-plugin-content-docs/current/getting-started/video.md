@@ -1,6 +1,7 @@
 ---
-sidebar_position: 4
 title: Realizzare un video
+sidebar_position: 4
+unlisted: true
 ---
 
 # Produrre un video da allegare ad un Bug
