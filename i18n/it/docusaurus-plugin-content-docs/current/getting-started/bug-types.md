@@ -1,7 +1,9 @@
 ---
-sidebar_position: 2
 title: Tipologie di bug
+sidebar_position: 2
+unlisted: true
 ---
+
 ## Riconoscere e trovare i bug
 
 Il termine bug (in italiano “baco”) identifica un errore che altera il corretto funzionamento di un software producendo, ad esempio, un risultato inatteso o errato. Una delle caratteristiche fondamentali di un buon Tryber è la capacità di individuare bug e trovare un modo per riprodurli. Per fare ciò, prima di tutto, è opportuno saper riconoscere i vari **tipi di bug** e le relative **gravità**, essendo questi due parametri profondamente connessi tra loro.
