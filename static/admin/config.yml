@@ -1,0 +1,93 @@
+# Sveltia CMS configuration (Decap/Netlify CMS compatible).
+# Docs: https://sveltiacms.app/docs
+#
+# `backend.base_url` is set at runtime in index.html to the current origin, so the
+# OAuth flow always goes through the /oauth endpoints of the same container.
+
+backend:
+  name: github
+  repo: AppQuality/unguess-docs # <- change to the repo that hosts this project
+  branch: main
+  # Every save is a commit on `branch`; the GitHub Action then redeploys the site.
+  commit_messages:
+    create: 'docs: create {{collection}} “{{slug}}”'
+    update: 'docs: update {{collection}} “{{slug}}”'
+    delete: 'docs: delete {{collection}} “{{slug}}”'
+    uploadMedia: 'docs: upload “{{path}}”'
+    deleteMedia: 'docs: delete “{{path}}”'
+
+app_title: UNGUESS Docs
+logo:
+  src: /img/favicon.ico
+# site_url / display_url are set at runtime in index.html (current origin).
+
+media_folder: static/img/uploads
+public_folder: /img/uploads
+
+slug:
+  encoding: ascii
+  clean_accents: true
+
+collections:
+  - name: docs_en
+    label: Docs (English)
+    label_singular: Doc (EN)
+    icon: article
+    folder: docs
+    extension: md
+    format: frontmatter
+    create: true
+    identifier_field: title
+    summary: '{{title}}'
+    nested:
+      depth: 5
+      subfolders: false
+    meta:
+      path: {}
+    sortable_fields: [sidebar_position, title]
+    fields: &doc_fields
+      - name: title
+        label: Title
+        widget: string
+        required: false
+        hint: Page title. If empty, the first heading in the body is used.
+      - name: sidebar_label
+        label: Sidebar label
+        widget: string
+        required: false
+      - name: sidebar_position
+        label: Sidebar position
+        widget: number
+        value_type: int
+        required: false
+      - name: description
+        label: Description (SEO)
+        widget: text
+        required: false
+      - name: slug
+        label: URL slug
+        widget: string
+        required: false
+        hint: Optional custom URL, e.g. "/" for the home page. Leave empty to use the file path.
+      - name: body
+        label: Body
+        widget: markdown
+        modes: [rich_text, raw]
+
+  - name: docs_it
+    label: Docs (Italiano)
+    label_singular: Doc (IT)
+    icon: translate
+    folder: i18n/it/docusaurus-plugin-content-docs/current
+    extension: md
+    format: frontmatter
+    create: true
+    identifier_field: title
+    summary: '{{title}}'
+    nested:
+      depth: 5
+      subfolders: false
+    meta:
+      path: {}
+    sortable_fields: [sidebar_position, title]
+    fields: *doc_fields

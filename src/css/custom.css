@@ -1,0 +1,80 @@
+/**
+ * UNGUESS theme for Infima (ported from AppQuality/unguess-docs).
+ */
+
+:root {
+  --ifm-color-primary: #2b8473;
+  --ifm-color-primary-dark: #206e6a;
+  --ifm-color-primary-darker: #0c4d5e;
+  --ifm-color-primary-darkest: #0c4d5e;
+  --ifm-color-primary-light: #6fd1be;
+  --ifm-color-primary-lighter: #abebdf;
+  --ifm-color-primary-lightest: #abebdf;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+
+  --ifm-heading-color: #2f3941;
+
+  /* Admonitions */
+  --ifm-color-info-contrast-foreground: #1466a9;
+  --ifm-color-info-contrast-background: #e3f2f9;
+  --ifm-color-info-dark: #1466a9;
+
+  --ifm-color-warning-contrast-foreground: #c57f12;
+  --ifm-color-warning-contrast-background: #fff7ee;
+  --ifm-color-warning-dark: #c57f12;
+
+  --ifm-color-danger-contrast-foreground: #d22f37;
+  --ifm-color-danger-contrast-background: #fbeaeb;
+  --ifm-color-danger-dark: #d22f37;
+
+  --ifm-color-success-contrast-foreground: #007d5a;
+  --ifm-color-success-contrast-background: #b3e8d9;
+  --ifm-color-success-dark: #007d5a;
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #e1eeec;
+  --ifm-color-primary-dark: #206e6a;
+  --ifm-color-primary-darker: #0c4d5e;
+  --ifm-color-primary-darkest: #0c4d5e;
+  --ifm-color-primary-light: #80b5ab;
+  --ifm-color-primary-lighter: #95c2b9;
+  --ifm-color-primary-lightest: #d5e6e3;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.4);
+  --ifm-heading-color: #e3e3e3;
+}
+
+.menu__link {
+  font-weight: var(--ifm-font-weight-base);
+}
+
+.menu__link--active {
+  font-weight: var(--ifm-font-weight-bold);
+}
+
+[data-theme='dark'] .pagination-nav__sublabel {
+  font-weight: var(--ifm-font-weight-base);
+}
+
+/* v3 admonitions use the `alert` classes: keep the v2 palette above. */
+.alert--info {
+  --ifm-alert-background-color: var(--ifm-color-info-contrast-background);
+  --ifm-alert-foreground-color: var(--ifm-color-info-contrast-foreground);
+  --ifm-alert-border-color: var(--ifm-color-info-dark);
+}
+.alert--warning {
+  --ifm-alert-background-color: var(--ifm-color-warning-contrast-background);
+  --ifm-alert-foreground-color: var(--ifm-color-warning-contrast-foreground);
+  --ifm-alert-border-color: var(--ifm-color-warning-dark);
+}
+.alert--danger {
+  --ifm-alert-background-color: var(--ifm-color-danger-contrast-background);
+  --ifm-alert-foreground-color: var(--ifm-color-danger-contrast-foreground);
+  --ifm-alert-border-color: var(--ifm-color-danger-dark);
+}
+.alert--success {
+  --ifm-alert-background-color: var(--ifm-color-success-contrast-background);
+  --ifm-alert-foreground-color: var(--ifm-color-success-contrast-foreground);
+  --ifm-alert-border-color: var(--ifm-color-success-dark);
+}

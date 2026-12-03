@@ -1,0 +1,11 @@
+node_modules
+build
+.docusaurus
+.cache-loader
+.git
+.github
+infra
+static/admin/sveltia-cms.js
+static/admin/chunks
+*.log
+.env*

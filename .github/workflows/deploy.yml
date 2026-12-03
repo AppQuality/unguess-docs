@@ -1,0 +1,44 @@
+name: Deploy
+
+# Every push to main (including commits made from /admin) rebuilds the image and
+# rolls it out on ECS through `cdk deploy`.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# CMS saves can arrive in bursts: run one deploy at a time and skip stale ones.
+concurrency:
+  group: deploy-production
+  cancel-in-progress: true
+
+permissions:
+  id-token: write # OIDC -> AWS
+  contents: read
+
+jobs:
+  deploy:
+    # Native ARM runner: the image targets Fargate Graviton, no QEMU emulation needed.
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: infra/package-lock.json
+
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
+          aws-region: ${{ vars.AWS_REGION || 'eu-west-1' }}
+
+      - name: Install CDK dependencies
+        working-directory: infra
+        run: npm ci --no-audit --no-fund
+
+      - name: cdk deploy
+        working-directory: infra
+        run: npx cdk deploy --require-approval never --progress events
