@@ -43,6 +43,8 @@ jobs:
           token: ${{ secrets.MONOREPO_READ_TOKEN }}
           path: monorepo
           fetch-depth: 0
+          # Claude can read this checkout: keep the token out of monorepo/.git/config.
+          persist-credentials: false
 
       - name: Resolve release range
         id: range
