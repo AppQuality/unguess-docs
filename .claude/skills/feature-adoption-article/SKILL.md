@@ -7,7 +7,11 @@ description: Scrive un articolo di adozione (EN + IT) per una funzionalità clie
 
 Obiettivo: per una funzionalità della piattaforma UNGUESS, produrre **un articolo in inglese e la sua versione italiana** nel support center (`docs.unguess.io`). L'articolo spiega cosa ottiene il cliente e lo guida a provarla in pochi passi semplici. Non è documentazione tecnica.
 
-Percorsi: in locale il monorepo è `~/dev/tryber-monorepo` e il repo docs è `/home/clochard/dev/unguess-docs`. Se il prompt indica percorsi diversi (es. il workflow `.github/workflows/feature-adoption.yml` in CI), usa quelli ovunque questa skill cita i percorsi locali.
+Percorsi usati sotto:
+- `$DOCS`: root di questo repo (`git rev-parse --show-toplevel`).
+- `$MONOREPO`: checkout di tryber-monorepo. Vale `$TRYBER_MONOREPO` se la variabile d'ambiente è impostata (il workflow `.github/workflows/feature-adoption.yml` lo fa in CI), altrimenti `$DOCS/../tryber-monorepo`. Se non esiste, chiedi all'utente dov'è.
+
+Risolvili all'inizio e usa sempre percorsi assoluti.
 
 Argomento: il nome della funzionalità (vedi catalogo sotto). Se manca, chiedi quale, mostrando il catalogo.
 
@@ -19,7 +23,7 @@ Cliente UNGUESS: product manager, UX researcher, QA lead, marketer. Conosce i su
 
 - **Valore prima di tutto.** Ogni sezione risponde a "cosa ottengo", non a "come è fatto".
 - **Zero tecnicismi.** Mai nominare API, endpoint, modelli AI, fornitori (OpenAI, Azure, Cognito…), nomi di componenti, feature flag, ID interni. "L'AI genera gli highlight" va bene, "il workflow generate-observations" no.
-- **Solo ciò che esiste.** Ogni capacità descritta va verificata nel codice di `~/dev/tryber-monorepo/packages/unguess-react` (e `unguess-api` se serve). Niente funzioni promesse, niente numeri inventati (tempi risparmiati, percentuali). Se un beneficio non è dimostrabile, descrivilo in modo qualitativo.
+- **Solo ciò che esiste.** Ogni capacità descritta va verificata nel codice di `$MONOREPO/packages/unguess-react` (e `unguess-api` se serve). Niente funzioni promesse, niente numeri inventati (tempi risparmiati, percentuali). Se un beneficio non è dimostrabile, descrivilo in modo qualitativo.
 - **Vocabolario cliente**, uguale a quello della UI: leggi le etichette in `unguess-react/src/locales/en/translation.json` e `src/locales/it/translation.json` e usa gli stessi termini (es. "Observation", "Insights", "Use case"). Nei passi, i nomi di bottoni/menu vanno in **grassetto** esattamente come appaiono nella UI di quella lingua.
 - **Funzionalità a pagamento o abilitate da feature flag**: se il codice la nasconde dietro una feature o un ruolo, scrivi che va attivata col proprio CSM, senza spiegare il meccanismo.
 - Tono: diretto, seconda persona ("you" / "tu"), frasi brevi, niente marketing gonfio ("rivoluzionario", "game changer").
@@ -84,7 +88,7 @@ Tipi: note, tip, info, warning, danger. Usane al massimo una o due per articolo.
 
 unguess-react ha già un'infrastruttura Playwright con API mockate: riusala, non scriverne una nuova.
 
-- Page object: `~/dev/tryber-monorepo/packages/unguess-react/tests/fixtures/pages/*.ts` (estendono `UnguessPage`, con metodi `loggedIn()`, `mockWorkspace()`, `mockWorkspacesList()`, `mockPreferences()` e mock specifici per pagina).
+- Page object: `$MONOREPO/packages/unguess-react/tests/fixtures/pages/*.ts` (estendono `UnguessPage`, con metodi `loggedIn()`, `mockWorkspace()`, `mockWorkspacesList()`, `mockPreferences()` e mock specifici per pagina).
 - Risposte JSON: `tests/api/<percorso API>/_<metodo>/200_*.json`.
 - Esempi d'uso: `tests/e2e/*.spec.ts` (insights, video, bug, plan, templates, campaign…).
 - Il dev server di test parte da solo (`webServer` in `playwright.config.ts`: `npx vite --mode test` su :3000).
@@ -97,7 +101,7 @@ Procedura:
    ```ts
    await page.setViewportSize({ width: 1440, height: 900 });
    await page.screenshot({
-     path: '/home/clochard/dev/unguess-docs/static/img/uploads/features/<slug>/en-overview.png',
+     path: '<$DOCS assoluto>/static/img/uploads/features/<slug>/en-overview.png',
    });
    ```
    Per un dettaglio usa `locator.screenshot()` sull'area interessata invece della pagina intera.

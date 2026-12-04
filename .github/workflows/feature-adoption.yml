@@ -136,6 +136,8 @@ jobs:
       - name: Update articles with Claude
         if: steps.range.outputs.relevant == 'true'
         uses: anthropics/claude-code-action@v1
+        env:
+          TRYBER_MONOREPO: ${{ github.workspace }}/monorepo
         with:
           anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
@@ -149,7 +151,6 @@ jobs:
             Contesto:
             - Repo docs (directory corrente): ${{ github.workspace }}
             - tryber-monorepo, al tag ${{ steps.range.outputs.new }}: ${{ github.workspace }}/monorepo
-              Usa questo percorso al posto di ~/dev/tryber-monorepo.
             - Nuovi rilasci in produzione da ${{ steps.range.outputs.old }} a ${{ steps.range.outputs.new }}.
               File cambiati: .adoption/files.txt
               Commit: .adoption/log.txt
