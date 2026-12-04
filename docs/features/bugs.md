@@ -1,8 +1,9 @@
 ---
-title: "Bugs: find, prioritize and share what to fix"
+title: 'Bugs: find, prioritize and share what to fix'
 sidebar_label: Bugs
 sidebar_position: 3
 description: Review the bugs found in your functional tests, filter what matters, set status and priority, discuss with your team and share a bug with a public link.
+unlisted: false
 ---
 
 A functional test can return dozens of bugs found on many devices. You need to know quickly which ones are serious, which ones are already known, and who on your team handles them. UNGUESS collects every bug in one list, groups duplicates under one unique bug, and gives you the tools to triage and track them without leaving the platform.
@@ -54,7 +55,6 @@ The public link opens the bug without an UNGUESS login and stays available for 5
 
 ## Next steps
 
-- Read [Bug types](../getting-started/bug-types.md) to understand the typologies you see in the list.
 - Invite your colleagues so they can comment and follow the test: see [Workspace collaboration](./workspace-collaboration.md).
 - Ask questions about your bugs in plain language: [Connect your AI assistant to UNGUESS](../89ec73eb10da.md).
 - Want to send bugs to the tools your team already uses? Open **Integrate with other tools** in the menu of the test, or talk to your CSM.
