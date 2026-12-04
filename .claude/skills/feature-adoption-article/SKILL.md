@@ -59,7 +59,7 @@ Screenshot solo dove il passo non è ovvio.
 (es. "riesci a condividere i 3 problemi principali senza guardare tutti i video").
 
 ## Next steps             (IT: ## Prossimi passi)
-Link ad articoli correlati del support center (solo se esistono) e invito a parlare col CSM.
+Link ad articoli correlati del support center (solo se esistono e non sono nascosti, vedi vincoli) e invito a parlare col CSM.
 ```
 
 Admonition ammesse, nel formato riconosciuto dal CMS (righe vuote attorno al contenuto):
@@ -81,6 +81,7 @@ Tipi: note, tip, info, warning, danger. Usane al massimo una o due per articolo.
 - La cartella `features/` ha `_category_.json` in entrambe le lingue (EN label "Features", IT "Funzionalità", `link.type: generated-index` con descrizione breve). Crealo se manca.
 - Frontmatter solo con i campi supportati dal CMS: `title`, `sidebar_label`, `sidebar_position`, `description`, `slug`, `unlisted`.
 - Link interni solo verso pagine esistenti: `onBrokenLinks: 'throw'` blocca la build.
+- **Mai link ad articoli nascosti**, in nessuna sezione e in nessuna lingua. Un articolo è nascosto se ha `unlisted: true` nel frontmatter, oppure se sta in una cartella (o sottocartella) il cui `_category_.json` ha `"customProps": {"hidden": true}` (oggi `getting-started/`). Controlla entrambi i casi, in EN e in IT, prima di inserire ogni link. Se l'unico articolo pertinente è nascosto, non linkarlo.
 - Immagini in `static/img/uploads/features/<slug>/`, referenziate come `/img/uploads/features/<slug>/<file>.png`. Nome file: `<locale>-<scena>.png` (es. `en-overview.png`).
 - Lavora su un branch (`docs/feature-<slug>`), mai su `master`: ogni push su `master` va in produzione.
 
@@ -141,4 +142,5 @@ Massimo 3-4 screenshot per articolo: overview, il passo chiave, il risultato.
 - [ ] Etichette UI in grassetto identiche alla UI della lingua dell'articolo.
 - [ ] EN e IT: stesso percorso, stessa struttura, screenshot nella lingua giusta.
 - [ ] Screenshot controllati a vista, senza dati reali.
+- [ ] Nessun link verso articoli `unlisted` o dentro cartelle `hidden`.
 - [ ] Build docs verde.
