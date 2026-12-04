@@ -4,9 +4,9 @@
  * Light theme = documents, dark theme = "Navy" surface. Only palette tokens below.
  */
 
-@import '@fontsource/poppins/latin-300.css';
-@import '@fontsource/poppins/latin-300-italic.css';
 @import '@fontsource/poppins/latin-400.css';
+@import '@fontsource/poppins/latin-400-italic.css';
+@import '@fontsource/poppins/latin-500.css';
 @import '@fontsource/poppins/latin-700.css';
 @import '@fontsource/poppins/latin-700-italic.css';
 
@@ -46,10 +46,11 @@
   --ifm-color-primary-lightest: var(--ug-navy-tint);
 
   /* Infima: type */
-  --ifm-font-family-base: 'Nexa', 'Poppins', Helvetica, Arial, sans-serif;
+  --ifm-font-family-base: 'Poppins', Helvetica, Arial, sans-serif;
   --ifm-heading-font-family: var(--ifm-font-family-base);
-  --ifm-font-weight-base: 300;
-  --ifm-font-weight-semibold: 400;
+  /* Same weights as the app design system (Zendesk Garden + semibold 500) */
+  --ifm-font-weight-base: 400;
+  --ifm-font-weight-semibold: 500;
   --ifm-font-weight-bold: 700;
   --ifm-heading-font-weight: 700;
   --ifm-font-color-base: var(--ug-ink);
