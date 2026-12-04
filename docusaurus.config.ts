@@ -73,6 +73,10 @@ const config: Config = {
           routeBasePath: '/',
         },
         blog: false,
+        // GA4 (G-7E3BSFVW2P) is configured inside this GTM container.
+        googleTagManager: {
+          containerId: 'GTM-5LN74QTN',
+        },
         theme: {
           customCss: './src/css/custom.css',
         },
