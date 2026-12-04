@@ -3,10 +3,9 @@ import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
 // Runs in Node.js at build time.
-// SITE_URL / GITHUB_REPO / GITHUB_BRANCH can be overridden at build time (Docker build args).
+// SITE_URL / GITHUB_REPO can be overridden at build time (Docker build args).
 const siteUrl = process.env.SITE_URL ?? 'https://docs.unguess.io';
 const githubRepo = process.env.GITHUB_REPO ?? 'AppQuality/unguess-docs';
-const githubBranch = process.env.GITHUB_BRANCH ?? 'master';
 
 const config: Config = {
   title: 'UNGUESS Support',
@@ -72,10 +71,6 @@ const config: Config = {
             });
           },
           routeBasePath: '/',
-          editUrl: ({locale, docPath}) =>
-            locale === 'en'
-              ? `https://github.com/${githubRepo}/edit/${githubBranch}/docs/${docPath}`
-              : `https://github.com/${githubRepo}/edit/${githubBranch}/i18n/${locale}/docusaurus-plugin-content-docs/current/${docPath}`,
         },
         blog: false,
         theme: {
