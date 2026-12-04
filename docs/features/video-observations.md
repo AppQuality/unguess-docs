@@ -53,7 +53,7 @@ If a video has a transcript but no AI highlights, click **Let AI detect highligh
 
 - Group highlights from all videos into findings with [Insights](./insights.md).
 - Upload and analyze your own recordings with [Hubs](./hubs.md).
-- Ask questions about your videos and transcripts from your AI assistant: [Connect your AI assistant to UNGUESS](../89ec73eb10da.md).
+- Ask questions about your videos and transcripts from your AI assistant: [Connect your AI assistant to UNGUESS](../integrations/connect-your-ai-assistant.md).
 
 :::info Not seeing the video page?
 

@@ -1,0 +1,79 @@
+.hero {
+  padding: 4rem 1.5rem 3rem;
+  text-align: center;
+  background: var(--ug-surface-card);
+  border-bottom: 1px solid var(--ug-border);
+}
+
+.hero h1 {
+  font-size: 2.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero p {
+  color: var(--ug-ink-muted);
+  max-width: 36rem;
+  margin: 0 auto 1.75rem;
+}
+
+.search {
+  width: min(32rem, 100%);
+  padding: 0.85rem 1.25rem;
+  font: inherit;
+  text-align: left;
+  color: var(--ug-ink-muted);
+  background: var(--ug-surface);
+  border: 1px solid var(--ug-border);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.search:hover,
+.search:focus-visible {
+  border-color: var(--ug-accent);
+}
+
+.main {
+  width: 100%;
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 4rem;
+}
+
+.group + .group {
+  margin-top: 2.5rem;
+}
+
+.group h2 {
+  font-size: 1.25rem;
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 1.25rem;
+  color: var(--ug-ink);
+  border: 1px solid var(--ug-border);
+  border-top: 3px solid var(--ug-accent);
+  border-radius: 8px;
+  transition: box-shadow 0.15s, transform 0.15s;
+}
+
+.card:hover {
+  color: var(--ug-ink);
+  text-decoration: none;
+  box-shadow: 0 4px 16px rgb(0 0 0 / 8%);
+  transform: translateY(-2px);
+}
+
+.card span {
+  color: var(--ug-ink-muted);
+  font-size: 0.9rem;
+}

@@ -1,0 +1,18 @@
+{
+  "link.item.label.Contact support": {
+    "message": "Contatta il supporto",
+    "description": "The label of footer link with label=Contact support linking to /help/contact-support"
+  },
+  "link.item.label.unguess.io": {
+    "message": "unguess.io",
+    "description": "The label of footer link with label=unguess.io linking to https://unguess.io"
+  },
+  "link.item.label.Privacy Policy": {
+    "message": "Privacy Policy",
+    "description": "The label of footer link with label=Privacy Policy linking to https://unguess.io/privacy-policy/"
+  },
+  "link.item.label.Terms and Conditions": {
+    "message": "Termini e condizioni",
+    "description": "The label of footer link with label=Terms and Conditions linking to https://unguess.io/terms-and-conditions/"
+  }
+}

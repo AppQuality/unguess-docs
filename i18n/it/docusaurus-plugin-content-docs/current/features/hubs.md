@@ -60,6 +60,6 @@ Per correggere titolo, nome del partecipante, dispositivo o data del test di una
 
 - [Video, trascrizioni e highlight](./video-observations.md): come analizzare una singola registrazione.
 - [Insights](./insights.md): come trasformare gli highlight in risultati da condividere.
-- [Collega il tuo assistente AI a UNGUESS](../89ec73eb10da.md): fai domande sui tuoi Hub dal tuo assistente AI.
+- [Collega il tuo assistente AI a UNGUESS](../integrations/connect-your-ai-assistant.md): fai domande sui tuoi Hub dal tuo assistente AI.
 
 Se non riesci ad aprire una registrazione per analizzarla, contatta il tuo CSM per attivare l'analisi video nel tuo workspace. Il tuo CSM può aiutarti anche a pianificare come usare gli Hub insieme ai test UNGUESS.

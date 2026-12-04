@@ -118,6 +118,11 @@ const config: Config = {
       },
       items: [
         {
+          href: 'https://app.unguess.io',
+          label: 'Open UNGUESS',
+          position: 'right',
+        },
+        {
           type: 'localeDropdown',
           position: 'right',
         },
@@ -125,6 +130,13 @@ const config: Config = {
     },
     footer: {
       style: 'light',
+      links: [
+        // Not in the navbar: the search plugin would index the article under a "Contact support" section.
+        {label: 'Contact support', to: '/help/contact-support'},
+        {label: 'unguess.io', href: 'https://unguess.io'},
+        {label: 'Privacy Policy', href: 'https://unguess.io/privacy-policy/'},
+        {label: 'Terms and Conditions', href: 'https://unguess.io/terms-and-conditions/'},
+      ],
       copyright: `© ${new Date().getFullYear()} UNGUESS`,
     },
     prism: {

@@ -1,0 +1,50 @@
+{
+  "version.label": {
+    "message": "Successivo",
+    "description": "The label for version current"
+  },
+  "sidebar.docsSidebar.category.Get started": {
+    "message": "Per iniziare",
+    "description": "The label for category 'Get started' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.Get started.link.generated-index.description": {
+    "message": "Cos'è UNGUESS, le parole che incontrerai nella piattaforma e come avviare la tua prima attività.",
+    "description": "The generated-index page description for category 'Get started' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.Test types": {
+    "message": "Tipi di test",
+    "description": "The label for category 'Test types' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.Features": {
+    "message": "Funzionalità",
+    "description": "The label for category 'Features' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.Features.link.generated-index.description": {
+    "message": "Cosa ti offre ogni funzionalità UNGUESS e come provarla in pochi minuti.",
+    "description": "The generated-index page description for category 'Features' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.Integrations and export": {
+    "message": "Integrazioni ed export",
+    "description": "The label for category 'Integrations and export' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.Integrations and export.link.generated-index.description": {
+    "message": "Porta i risultati fuori da UNGUESS e usali negli strumenti che il tuo team usa già.",
+    "description": "The generated-index page description for category 'Integrations and export' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.Account and billing": {
+    "message": "Account e pagamenti",
+    "description": "The label for category 'Account and billing' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.Account and billing.link.generated-index.description": {
+    "message": "Il tuo profilo, la sicurezza dell'accesso, chi vede cosa, i pagamenti e come UNGUESS protegge i tuoi dati.",
+    "description": "The generated-index page description for category 'Account and billing' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.Help": {
+    "message": "Aiuto",
+    "description": "The label for category 'Help' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.Help.link.generated-index.description": {
+    "message": "Risposte alle domande più comuni, soluzioni ai problemi frequenti e come contattarci.",
+    "description": "The generated-index page description for category 'Help' in sidebar 'docsSidebar'"
+  }
+}
