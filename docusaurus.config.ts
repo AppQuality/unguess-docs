@@ -84,6 +84,25 @@ const config: Config = {
     ],
   ],
 
+  themes: [
+    [
+      '@easyops-cn/docusaurus-search-local',
+      {
+        // Index built at build time, searched in the browser: no external service.
+        hashed: true,
+        language: ['en', 'it'],
+        docsRouteBasePath: '/',
+        indexBlog: false,
+        // Typo tolerance: terms longer than 1 char also match with 1 edit (e.g. "screnshot").
+        fuzzyMatchingDistance: 1,
+        highlightSearchTermsOnTargetPage: true,
+        searchResultLimits: 8,
+        // Hidden folders (customProps.hidden) stay out of search too.
+        ignoreFiles: [/^getting-started(\/|$)/],
+      },
+    ],
+  ],
+
   themeConfig: {
     image: 'img/unguess-social-card.png',
     colorMode: {

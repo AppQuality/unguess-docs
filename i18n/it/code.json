@@ -1,0 +1,56 @@
+{
+  "search.fullscreen.placeholder": {
+    "message": "Cerca negli articoli"
+  },
+  "search.fullscreen.loading": {
+    "message": "Caricamento…"
+  },
+  "search.fullscreen.noArticles": {
+    "message": "Nessun articolo disponibile."
+  },
+  "search.fullscreen.general": {
+    "message": "Generale"
+  },
+  "search.fullscreen.noResults": {
+    "message": "Nessun risultato per “{query}”"
+  },
+  "search.fullscreen.navigate": {
+    "message": "per spostarti"
+  },
+  "search.fullscreen.open": {
+    "message": "per aprire"
+  },
+  "search.fullscreen.close": {
+    "message": "per chiudere"
+  },
+  "search.fullscreen.closeButton": {
+    "message": "Chiudi la ricerca"
+  },
+  "search.fullscreen.scopeAll": {
+    "message": "Tutti"
+  },
+  "search.fullscreen.recent": {
+    "message": "Recenti"
+  },
+  "search.fullscreen.noResultsHint": {
+    "message": "Prova con meno parole o parole diverse, oppure sfoglia tutti gli articoli."
+  },
+  "search.fullscreen.browseAll": {
+    "message": "Sfoglia tutti gli articoli"
+  },
+  "search.fullscreen.clear": {
+    "message": "Cancella"
+  },
+  "search.fullscreen.filter": {
+    "message": "Filtra per sezione"
+  },
+  "search.fullscreen.inThisArticle": {
+    "message": "In questo articolo"
+  },
+  "search.fullscreen.openArticle": {
+    "message": "Apri l'articolo"
+  },
+  "search.fullscreen.switchSection": {
+    "message": "per cambiare sezione"
+  }
+}
