@@ -52,5 +52,125 @@
   },
   "search.fullscreen.switchSection": {
     "message": "per cambiare sezione"
+  },
+  "home.meta.title": {
+    "message": "Support Center"
+  },
+  "home.meta.description": {
+    "message": "Guide, risposte e aiuto per sfruttare al meglio UNGUESS."
+  },
+  "home.hero.title": {
+    "message": "Come possiamo aiutarti?"
+  },
+  "home.hero.subtitle": {
+    "message": "Guide e risposte per testare il tuo prodotto con persone reali e agire su ciò che ti dicono."
+  },
+  "home.hero.search": {
+    "message": "Cerca negli articoli"
+  },
+  "home.start.title": {
+    "message": "Per iniziare"
+  },
+  "home.start.what.title": {
+    "message": "Cos'è UNGUESS?"
+  },
+  "home.start.what.text": {
+    "message": "Testa il tuo prodotto con persone reali e trasforma ciò che fanno in decisioni."
+  },
+  "home.start.concepts.title": {
+    "message": "Concetti chiave"
+  },
+  "home.start.concepts.text": {
+    "message": "Workspace, attività, gravità, highlight: le parole che incontrerai."
+  },
+  "home.start.first.title": {
+    "message": "La tua prima attività"
+  },
+  "home.start.first.text": {
+    "message": "Parti da un template, dalle tue registrazioni o da un'intervista AI."
+  },
+  "home.start.account.title": {
+    "message": "Crea il tuo account"
+  },
+  "home.start.account.text": {
+    "message": "Registrati con l'email di lavoro o con Google, oppure entra nel tuo team."
+  },
+  "home.popular.title": {
+    "message": "Funzionalità più usate"
+  },
+  "home.popular.videos.title": {
+    "message": "Video e highlight"
+  },
+  "home.popular.videos.text": {
+    "message": "Trova i momenti chiave senza guardare tutto."
+  },
+  "home.popular.bugs.title": {
+    "message": "Bug"
+  },
+  "home.popular.bugs.text": {
+    "message": "Trova, dai priorità e condividi cosa correggere."
+  },
+  "home.popular.insights.title": {
+    "message": "Insights"
+  },
+  "home.popular.insights.text": {
+    "message": "Trasforma gli highlight in risultati da condividere."
+  },
+  "home.popular.interviews.title": {
+    "message": "Interviste AI"
+  },
+  "home.popular.interviews.text": {
+    "message": "Ascolta i tuoi utenti senza fissare nemmeno una call."
+  },
+  "home.popular.templates.title": {
+    "message": "Template e piani"
+  },
+  "home.popular.templates.text": {
+    "message": "Prepara il prossimo test in autonomia."
+  },
+  "home.popular.assistant.title": {
+    "message": "Assistente AI"
+  },
+  "home.popular.assistant.text": {
+    "message": "Fai domande sui tuoi test in linguaggio naturale."
+  },
+  "home.resources.title": {
+    "message": "Risorse"
+  },
+  "home.resources.types.title": {
+    "message": "Quale test mi serve?"
+  },
+  "home.resources.types.text": {
+    "message": "Funzionali, ricerca UX, accessibilità e sicurezza."
+  },
+  "home.resources.export.title": {
+    "message": "Esporta i tuoi dati"
+  },
+  "home.resources.export.text": {
+    "message": "Porta bug, highlight e report dove ti servono."
+  },
+  "home.resources.faq.title": {
+    "message": "FAQ"
+  },
+  "home.resources.faq.text": {
+    "message": "Risposte rapide alle domande più comuni."
+  },
+  "home.resources.support.title": {
+    "message": "Contatta il supporto"
+  },
+  "home.resources.support.text": {
+    "message": "Parla con il tuo CSM o con il nostro supporto."
+  },
+  "home.popular.hubs.title": {
+    "message": "Hub"
+  },
+  "home.popular.hubs.text": {
+    "message": "Analizza le registrazioni fatte da te."
+  },
+  "home.popular.collaboration.title": {
+    "message": "Collaborazione nel workspace"
+  },
+  "home.popular.collaboration.text": {
+    "message": "Coinvolgi il tuo team nei test."
   }
 }

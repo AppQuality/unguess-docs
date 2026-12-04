@@ -62,5 +62,5 @@ Il link pubblico apre il bug senza login a UNGUESS e resta disponibile per 50 gi
 
 - Leggi [Tipologie di bug](../getting-started/bug-types.md) per capire le tipologie che vedi nella lista.
 - Invita i tuoi colleghi a commentare e seguire il test: vedi [Collaborazione nel workspace](./workspace-collaboration.md).
-- Fai domande sui tuoi bug in linguaggio naturale: [Collega il tuo assistente AI a UNGUESS](../89ec73eb10da.md).
+- Fai domande sui tuoi bug in linguaggio naturale: [Collega il tuo assistente AI a UNGUESS](../integrations/connect-your-ai-assistant.md).
 - Vuoi mandare i bug negli strumenti che il tuo team usa già? Apri **Integrate with other tools** nel menu del test, oppure parlane col tuo CSM.

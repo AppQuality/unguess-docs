@@ -64,7 +64,7 @@ In Copilot, you add UNGUESS as a tool to an agent in Copilot Studio. Everyone wh
 
 :::note Menus can change
 
-The menus of these AI assistants change often. If what you see is different from these steps, follow the full guide [Connect your AI assistant to UNGUESS](../89ec73eb10da.md), which links to each assistant's own help.
+The menus of these AI assistants change often. If what you see is different from these steps, follow the full guide [Connect your AI assistant to UNGUESS](../integrations/connect-your-ai-assistant.md), which links to each assistant's own help.
 
 :::
 
@@ -115,7 +115,7 @@ The last prompt only works if your AI assistant is also connected to your ticket
 
 ## Next steps
 
-- [Connect your AI assistant to UNGUESS](../89ec73eb10da.md): setup, the full list of what your assistant can read and change, more example questions and troubleshooting.
+- [Connect your AI assistant to UNGUESS](../integrations/connect-your-ai-assistant.md): setup, the full list of what your assistant can read and change, more example questions and troubleshooting.
 - [Bugs](./bugs.md): how to prioritize and share bugs in the platform.
 - [Videos and highlights](./video-observations.md): how to work with transcripts and highlights.
 

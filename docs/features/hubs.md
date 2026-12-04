@@ -58,6 +58,6 @@ To fix the title, participant name, device or test date of a recording, use **Ed
 
 - [Video, transcripts and highlights](./video-observations.md): how to analyze a single recording.
 - [Insights](./insights.md): how to turn highlights into findings to share.
-- [Connect your AI assistant to UNGUESS](../89ec73eb10da.md): ask questions about your Hubs from your AI assistant.
+- [Connect your AI assistant to UNGUESS](../integrations/connect-your-ai-assistant.md): ask questions about your Hubs from your AI assistant.
 
 If you cannot open a recording to analyze it, contact your CSM to enable video analysis for your workspace. Your CSM can also help you plan how to use Hubs together with UNGUESS tests.

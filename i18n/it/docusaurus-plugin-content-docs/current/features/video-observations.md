@@ -59,7 +59,7 @@ Se un video ha la trascrizione ma nessun highlight dell'AI, clicca **Let AI dete
 
 - Raggruppa gli highlight di tutti i video in risultati con [Insights](./insights.md).
 - Carica e analizza le tue registrazioni con gli [Hub](./hubs.md).
-- Fai domande su video e trascrizioni dal tuo assistente AI: [Collega il tuo assistente AI a UNGUESS](../89ec73eb10da.md).
+- Fai domande su video e trascrizioni dal tuo assistente AI: [Collega il tuo assistente AI a UNGUESS](../integrations/connect-your-ai-assistant.md).
 
 :::info Non vedi la pagina del video?
 

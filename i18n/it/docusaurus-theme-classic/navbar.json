@@ -1,0 +1,10 @@
+{
+  "logo.alt": {
+    "message": "UNGUESS Logo",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.Open UNGUESS": {
+    "message": "Apri UNGUESS",
+    "description": "Navbar item with label Open UNGUESS"
+  }
+}
