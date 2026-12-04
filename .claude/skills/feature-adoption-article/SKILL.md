@@ -7,6 +7,8 @@ description: Scrive un articolo di adozione (EN + IT) per una funzionalità clie
 
 Obiettivo: per una funzionalità della piattaforma UNGUESS, produrre **un articolo in inglese e la sua versione italiana** nel support center (`docs.unguess.io`). L'articolo spiega cosa ottiene il cliente e lo guida a provarla in pochi passi semplici. Non è documentazione tecnica.
 
+Percorsi: in locale il monorepo è `~/dev/tryber-monorepo` e il repo docs è `/home/clochard/dev/unguess-docs`. Se il prompt indica percorsi diversi (es. il workflow `.github/workflows/feature-adoption.yml` in CI), usa quelli ovunque questa skill cita i percorsi locali.
+
 Argomento: il nome della funzionalità (vedi catalogo sotto). Se manca, chiedi quale, mostrando il catalogo.
 
 ## Lettore
