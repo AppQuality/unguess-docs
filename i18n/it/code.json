@@ -1,0 +1,12 @@
+{
+  "search.fullscreen.placeholder": {"message": "Cerca negli articoli"},
+  "search.fullscreen.loading": {"message": "Caricamento…"},
+  "search.fullscreen.noArticles": {"message": "Nessun articolo disponibile."},
+  "search.fullscreen.general": {"message": "Generale"},
+  "search.fullscreen.noResults": {"message": "Nessun risultato per “{query}”."},
+  "search.fullscreen.allArticles": {"message": "Tutti gli articoli"},
+  "search.fullscreen.navigate": {"message": "per spostarti"},
+  "search.fullscreen.open": {"message": "per aprire"},
+  "search.fullscreen.close": {"message": "per chiudere"},
+  "search.fullscreen.closeButton": {"message": "Chiudi la ricerca"}
+}
