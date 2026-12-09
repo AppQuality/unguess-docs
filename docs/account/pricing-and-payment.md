@@ -25,7 +25,3 @@ For tests that need a custom setup, you send the plan as a request:
 1. Submit the plan. Its status becomes **Under review**.
 2. An UNGUESS expert reviews it and prepares a quote, usually within 3 to 5 business days. You receive an email when it's ready.
 3. Open the plan: its status is **Waiting for you**. Check the **Final price** in **Request Summary** and click **Confirm Activity**, or **Return to draft** to change something.
-
-## Agreements
-
-Many companies work with UNGUESS under an agreement that covers several tests over a period. Their activities are usually managed by the UNGUESS contact: they arrive in the platform already approved, with nothing to pay online. Your CSM handles quotes and invoicing with you. For questions about invoices, agreements or prices, contact your CSM.

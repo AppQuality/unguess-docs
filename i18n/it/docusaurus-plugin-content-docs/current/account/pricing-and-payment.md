@@ -25,7 +25,3 @@ Per i test che richiedono una configurazione su misura, invii il piano come rich
 1. Invia il piano. Il suo stato diventa **Under review**.
 2. Un esperto UNGUESS lo valuta e prepara un preventivo, di solito entro 3-5 giorni lavorativi. Ricevi un'email quando è pronto.
 3. Apri il piano: il suo stato è **Waiting for you**. Controlla il **Final price** in **Request Summary** e clicca **Confirm Activity**, oppure **Return to draft** per modificare qualcosa.
-
-## Accordi
-
-Molte aziende lavorano con UNGUESS con un accordo che copre più test in un periodo. Le loro attività sono di solito gestite dal referente UNGUESS: arrivano nella piattaforma già approvate, senza nulla da pagare online. Il tuo CSM gestisce con te preventivi e fatturazione. Per domande su fatture, accordi o prezzi, contatta il tuo CSM.
