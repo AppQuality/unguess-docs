@@ -56,5 +56,5 @@ Catia is an AI assistant and can make mistakes. Read the final guide once, as if
 
 - Analyze the recordings with [Video and observations](./video-observations.md) and collect findings in [Insights](./insights.md).
 - Learn how to set up any activity in [Plan and templates](./plan-and-templates.md).
-- Ask your AI assistant about the interviews: see [Connect your AI assistant to UNGUESS](../89ec73eb10da.md).
+- Ask your AI assistant about the interviews: see [Connect your AI assistant to UNGUESS](../integrations/connect-your-ai-assistant.md).
 - Don't see **Create AI interview** in your workspace, or want UNGUESS to recruit participants for you? Talk to your CSM.

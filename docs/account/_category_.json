@@ -1,0 +1,8 @@
+{
+  "label": "Account and billing",
+  "position": 5,
+  "link": {
+    "type": "generated-index",
+    "description": "Your profile, sign-in security, who can see what, payments, and how UNGUESS protects your data."
+  }
+}

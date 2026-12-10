@@ -1,6 +1,8 @@
 ---
 title: Collega il tuo assistente AI a UNGUESS
-slug: connnect-your-ai-assistant
+slug: /connnect-your-ai-assistant
+sidebar_label: Collega il tuo assistente AI
+sidebar_position: 2
 unlisted: false
 ---
 

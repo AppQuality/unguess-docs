@@ -62,5 +62,5 @@ I temi con molti highlight di più utenti sono di solito i candidati migliori pe
 
 - Scopri come guardare i video e salvare gli highlight in [Video, trascrizioni e osservazioni](./video-observations.md).
 - Analizza le tue registrazioni con gli [Hub](./hubs.md).
-- Fai domande sui tuoi test in linguaggio naturale: [Collega il tuo assistente AI a UNGUESS](../89ec73eb10da.md).
+- Fai domande sui tuoi test in linguaggio naturale: [Collega il tuo assistente AI a UNGUESS](../integrations/connect-your-ai-assistant.md).
 - Non vedi la scheda **Themes and insights** nel tuo test? Contatta il tuo CSM per attivarla.

@@ -64,7 +64,7 @@ In Copilot aggiungi UNGUESS come strumento a un agente in Copilot Studio. Chi us
 
 :::note I menu possono cambiare
 
-I menu di questi assistenti AI cambiano spesso. Se quello che vedi è diverso da questi passaggi, segui la guida completa [Collega il tuo assistente AI a UNGUESS](../89ec73eb10da.md), che rimanda alla guida ufficiale di ciascun assistente.
+I menu di questi assistenti AI cambiano spesso. Se quello che vedi è diverso da questi passaggi, segui la guida completa [Collega il tuo assistente AI a UNGUESS](../integrations/connect-your-ai-assistant.md), che rimanda alla guida ufficiale di ciascun assistente.
 
 :::
 
@@ -115,7 +115,7 @@ L'ultimo prompt funziona solo se il tuo assistente AI è collegato anche al tuo 
 
 ## Prossimi passi
 
-- [Collega il tuo assistente AI a UNGUESS](../89ec73eb10da.md): configurazione, elenco completo di cosa può leggere e modificare il tuo assistente, altre domande di esempio e risoluzione dei problemi.
+- [Collega il tuo assistente AI a UNGUESS](../integrations/connect-your-ai-assistant.md): configurazione, elenco completo di cosa può leggere e modificare il tuo assistente, altre domande di esempio e risoluzione dei problemi.
 - [Bug](./bugs.md): come dare priorità ai bug e condividerli sulla piattaforma.
 - [Video e highlight](./video-observations.md): come lavorare con trascrizioni e highlight.
 

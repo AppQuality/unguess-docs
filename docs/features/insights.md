@@ -56,5 +56,5 @@ Themes with many highlights from several users are usually the best candidates f
 
 - Learn how to watch videos and save highlights in [Video, transcripts and observations](./video-observations.md).
 - Analyze your own recordings with [Hubs](./hubs.md).
-- Ask questions about your tests in plain language: [Connect your AI assistant to UNGUESS](../89ec73eb10da.md).
+- Ask questions about your tests in plain language: [Connect your AI assistant to UNGUESS](../integrations/connect-your-ai-assistant.md).
 - Don't see the **Themes and insights** tab on your test? Contact your CSM to enable it.

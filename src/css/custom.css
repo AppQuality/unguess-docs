@@ -364,6 +364,10 @@ b {
 }
 
 /* Breadcrumbs */
+.theme-doc-breadcrumbs {
+  margin-bottom: 1.25rem;
+}
+
 .breadcrumbs__link {
   font-size: 0.8125rem;
   padding: 0.2rem 0.6rem;
