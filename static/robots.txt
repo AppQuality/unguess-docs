@@ -4,3 +4,4 @@ Disallow: /admin/
 Disallow: /oauth/
 
 Sitemap: https://docs.unguess.io/sitemap.xml
+Sitemap: https://docs.unguess.io/it/sitemap.xml

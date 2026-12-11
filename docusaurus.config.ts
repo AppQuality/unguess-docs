@@ -80,6 +80,8 @@ const config: Config = {
         theme: {
           customCss: './src/css/custom.css',
         },
+        // The search page has no content worth indexing.
+        sitemap: {ignorePatterns: ['/search', '/it/search']},
       } satisfies Preset.Options,
     ],
   ],
