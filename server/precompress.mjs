@@ -5,7 +5,7 @@ import {join} from 'node:path';
 import {brotliCompressSync, constants, gzipSync} from 'node:zlib';
 
 const dir = process.argv[2] ?? 'build';
-const EXT = /\.(html|js|mjs|css|json|svg|xml|txt|yml|yaml|map|ico|wasm)$/i;
+const EXT = /\.(html|js|mjs|css|json|svg|xml|txt|md|yml|yaml|map|ico|wasm)$/i;
 const MIN_SIZE = 1024;
 
 let count = 0;

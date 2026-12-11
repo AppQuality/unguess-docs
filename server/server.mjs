@@ -46,6 +46,7 @@ const MIME = {
   '.yaml': 'text/yaml; charset=utf-8',
   '.xml': 'application/xml; charset=utf-8',
   '.txt': 'text/plain; charset=utf-8',
+  '.md': 'text/markdown; charset=utf-8',
   '.svg': 'image/svg+xml',
   '.png': 'image/png',
   '.jpg': 'image/jpeg',
@@ -329,6 +330,13 @@ const server = createServer(async (req, res) => {
     // The CMS loads ./config.yml relative to the page: /admin must end with a slash.
     if (pathname === '/admin') {
       res.writeHead(301, {...BASE_HEADERS, Location: `/admin/${url.search}`});
+      return res.end();
+    }
+
+    // Old slug with a typo, already shared in links: keep it working.
+    const typo = pathname.match(/^(\/it)?\/connnect-your-ai-assistant(\.md)?$/);
+    if (typo) {
+      res.writeHead(301, {...BASE_HEADERS, Location: `${typo[1] ?? ''}/connect-your-ai-assistant${typo[2] ?? ''}${url.search}`});
       return res.end();
     }
 
