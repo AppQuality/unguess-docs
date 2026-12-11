@@ -84,6 +84,37 @@ const config: Config = {
     ],
   ],
 
+  plugins: [
+    [
+      // llms.txt / llms-full.txt and a .md copy of every page, for AI agents (llmstxt.org).
+      'docusaurus-plugin-llms',
+      {
+        title: 'UNGUESS Support Center',
+        description:
+          'How to use UNGUESS, the platform to test digital products with real people: tests, bugs, videos, insights, account and help.',
+        generateMarkdownFiles: true,
+        excludeImports: true,
+        removeDuplicateHeadings: true,
+        // Tester-only pages, hidden from the sidebar and search too.
+        ignoreFiles: ['getting-started/**'],
+        // Same order as the sidebar (default is alphabetical by folder).
+        includeOrder: [
+          'start/what-is-unguess.md',
+          'start/key-concepts.md',
+          'start/create-your-account.md',
+          'start/your-first-activity.md',
+          'start/**',
+          'test-types/overview.md',
+          'test-types/**',
+          'features/**',
+          'integrations/**',
+          'account/**',
+          'help/**',
+        ],
+      },
+    ],
+  ],
+
   themes: [
     [
       '@easyops-cn/docusaurus-search-local',
