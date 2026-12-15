@@ -52,7 +52,7 @@ La piattaforma UNGUESS è in inglese: per questo i nomi di pulsanti e menu sono 
 
 :::tip Riusa quello che funziona
 
-Apri il menu **⋮** in alto a destra nel piano e scegli **Save as template**. La prossima volta lo trovi in **Custom** nella pagina Templates.
+Apri il menu **⋮** in alto a destra nel piano e scegli **Save as template**. La prossima volta lo trovi in **Custom** nella pagina Templates. Vale anche per i piani di interviste con AI: un template salvato da uno di questi riparte dal prezzo del template originale, non da un preventivo personalizzato.
 
 :::
 

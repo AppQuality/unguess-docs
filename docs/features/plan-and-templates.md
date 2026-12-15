@@ -46,7 +46,7 @@ Setting up a test usually means a round of emails before anything starts. With t
 
 :::tip Reuse what works
 
-Open the **⋮** menu at the top right of a plan and choose **Save as template**. Next time you'll find it under **Custom** on the Templates page.
+Open the **⋮** menu at the top right of a plan and choose **Save as template**. Next time you'll find it under **Custom** on the Templates page. This works for AI interview plans too: a template saved from one starts again from the original template price, not from a custom quote.
 
 :::
 
