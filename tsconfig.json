@@ -8,5 +8,5 @@
     "ignoreDeprecations": "6.0",
     "strict": true
   },
-  "exclude": [".docusaurus", "build", "infra", "static", "server", "scripts"]
+  "exclude": [".docusaurus", "build", "infra", "static", "server", "scripts", "monorepo", ".adoption"]
 }
