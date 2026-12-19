@@ -1,6 +1,6 @@
 ---
 title: Connect your AI assistant to UNGUESS
-slug: /connnect-your-ai-assistant
+slug: /connect-your-ai-assistant
 sidebar_label: Connect your AI assistant
 sidebar_position: 2
 unlisted: false
