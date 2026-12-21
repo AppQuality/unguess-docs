@@ -57,4 +57,4 @@ The public link opens the bug without an UNGUESS login and stays available for 5
 
 - Invite your colleagues so they can comment and follow the test: see [Workspace collaboration](./workspace-collaboration.md).
 - Ask questions about your bugs in plain language: [Connect your AI assistant to UNGUESS](../integrations/connect-your-ai-assistant.md).
-- Want to send bugs to the tools your team already uses? Open **Integrate with other tools** in the menu of the test, or talk to your CSM.
+- Want to send bugs to the tools your team already uses? See [Integrations](./integrations.md), or talk to your CSM.
