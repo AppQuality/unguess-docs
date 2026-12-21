@@ -125,6 +125,7 @@ Massimo 3-4 screenshot per articolo: overview, il passo chiave, il risultato.
 | `hubs` | Hub: caricare i propri video e analizzarli | `src/pages/Hubs/`, `src/features/mediaUpload/` | `tests/e2e/campaign.spec.ts` (verifica) |
 | `ai-assistant-mcp` | Collegare l'assistente AI a UNGUESS | esiste già `docs/89ec73eb10da.md`: aggiorna/collega, non duplicare | nessuno (niente screenshot app) |
 | `workspace-collaboration` | Progetti, inviti, watcher, notifiche | `src/pages/Dashboard/`, `src/pages/Campaign/WatcherList/`, `src/pages/Profile/` | `project.spec.ts`, `dashboard_home.spec.ts`, `profile/` |
+| `integrations` | Integrazioni: invio bug a Jira, Azure DevOps o file CSV/XML | `src/pages/Integrations/`, `src/pages/Campaign/EntityPageWrapper.tsx` | `tests/docs-screenshots/` (mock con `page.route`) |
 
 ## Flusso di lavoro
 
